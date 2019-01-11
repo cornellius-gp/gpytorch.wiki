@@ -2,5 +2,11 @@
 - Commit the bumped version number to master
 - Create a tag with the release name and push it (e.g. `git tag 0.1.0.rc3 && git push origin 0.1.0.rc3`)
 - On Github, update the new release with some release notes. Include major new features and bug fixes.
+# Uploading to PyPI
 - Locally create a packaged version (`python setup.py sdist`)
 - Upload the latest package to PyPI (`twine upload dist/gpytorch-<version_number>.tar.gz`)
+# Uploading to Anaconda Cloud
+- Let the meta.yaml file know about the pytorch channel `conda config --append channels pytorch`
+- Run `conda-build .`
+- Upload the latest package to Anaconda Cloud using the command printed out at the end of `conda-build`.
+
