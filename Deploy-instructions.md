@@ -6,6 +6,7 @@
 - Locally create a packaged version (`python setup.py sdist`)
 - Upload the latest package to PyPI (`twine upload dist/gpytorch-<version_number>.tar.gz`)
 # Uploading to Anaconda Cloud
+- Make sure you have `conda-build` installed: `conda install conda-build`
 - Let the meta.yaml file know about the pytorch channel `conda config --append channels pytorch`
 - Run `conda-build .`
 - Upload the latest package to Anaconda Cloud using the command printed out at the end of `conda-build`.
