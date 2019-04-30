@@ -8,6 +8,7 @@
 # Uploading to Anaconda Cloud
 - Make sure you have `conda-build` installed: `conda install conda-build`
 - Let the meta.yaml file know about the pytorch channel `conda config --append channels pytorch`
-- Run `conda-build .`
+- Change in to the `.conda` directory: `cd .conda`
+- Run `conda-build .` in the `.conda` directory
 - Upload the latest package to Anaconda Cloud using the command printed out at the end of `conda-build`.
 
