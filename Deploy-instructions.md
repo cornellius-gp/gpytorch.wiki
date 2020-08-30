@@ -1,6 +1,9 @@
 - Edit `gpytorch/__init__.py` and bump up the version number (e.g. `0.1.0.rc3`)
 - If necessary: update the minimum PyTorch version:
   - In setup.py
+  - In README.md
+  - In requirements.txt
+  - In .travis.yaml
   - In `.conda/meta.yaml`
 - Commit the bumped version number + updated dependencies to master
 - Create a tag with the release name and push it (e.g. `git tag 0.1.0.rc3 && git push origin 0.1.0.rc3`)
