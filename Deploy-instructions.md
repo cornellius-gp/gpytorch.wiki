@@ -8,6 +8,10 @@
 - Commit the bumped version number + updated dependencies to master
 - Create a tag with the release name and push it (e.g. `git tag 0.1.0.rc3 && git push origin 0.1.0.rc3`)
 - On Github, update the new release with some release notes. Include major new features and bug fixes.
+# Add the new version to ReadTheDocs
+- Go to the RTD admin page for GPyTorch and click on the "Versions" tab
+- Find the latest tag under "Activate a Version", and click the "Activate" button. Check the "active" check box.
+- Under "Admin > Advanced Settings", change the default version to the latest version.
 # Uploading to PyPI
 - Locally create a packaged version (`python setup.py sdist`)
 - Upload the latest package to PyPI (`twine upload dist/gpytorch-<version_number>.tar.gz`)
