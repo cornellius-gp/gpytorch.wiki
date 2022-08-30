@@ -1,5 +1,4 @@
-- Edit `gpytorch/__init__.py` and bump up the version number (e.g. `0.1.0.rc3`)
-- If necessary: update the minimum PyTorch/Python version:
+- If necessary: update the minimum PyTorch/Python version, and the minimum `linear_operator` version:
   - In setup.py
   - In README.md
   - In requirements.txt
