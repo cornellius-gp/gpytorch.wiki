@@ -5,7 +5,6 @@
   - In .github/workflows/*.yml
   - In `.conda/meta.yaml`
   - In `environment.yaml`
-- Commit the bumped version number + updated dependencies to master
 - Create a tag with the release name and push it (e.g. `git tag 0.1.0.rc3 && git push origin 0.1.0.rc3`)
 - On Github, update the new release with some release notes. Include major new features and bug fixes.
 
