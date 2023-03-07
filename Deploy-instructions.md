@@ -1,10 +1,8 @@
 - If necessary: update the minimum PyTorch/Python version, and the minimum `linear_operator` version:
   - In setup.py
   - In README.md
-  - In requirements.txt
   - In .github/workflows/*.yml
   - In `.conda/meta.yaml`
-  - In `environment.yaml`
 - Create a tag with the release name and push it (e.g. `git tag 0.1.0.rc3 && git push origin 0.1.0.rc3`)
 - On Github, update the new release with some release notes. Include major new features and bug fixes.
 
